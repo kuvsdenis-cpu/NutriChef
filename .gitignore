@@ -1,0 +1,18 @@
+# Сборка и кэши
+build/
+.gradle/
+.kotlin/
+app/build/
+
+# IDE
+.idea/
+
+# Локальные настройки
+local.properties
+
+# Скрипты настройки (не часть проекта)
+setup_aider_ai.py
+start-aider.bat
+.aider*
+app/src/main/assets/ingredients.json
+app/src/main/assets/ingredients_main.json

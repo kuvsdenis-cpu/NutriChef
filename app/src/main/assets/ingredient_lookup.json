@@ -1,0 +1,3714 @@
+{
+  "Селедка": {
+    "id": 1717,
+    "confidence": "high"
+  },
+  "Грибы": {
+    "id": 1145,
+    "confidence": "high"
+  },
+  "Лук": {
+    "id": 1367,
+    "confidence": "high"
+  },
+  "Картошка": {
+    "id": 1251,
+    "confidence": "high"
+  },
+  "Морковь": {
+    "id": 1454,
+    "confidence": "high"
+  },
+  "Яйца": {
+    "id": 2003,
+    "confidence": "high"
+  },
+  "Зелёный лук": {
+    "id": 1369,
+    "confidence": "high"
+  },
+  "Укроп": {
+    "id": 1883,
+    "confidence": "high"
+  },
+  "Соль": {
+    "id": 1791,
+    "confidence": "high"
+  },
+  "Растительное масло": {
+    "id": 1415,
+    "confidence": "high"
+  },
+  "Майонез": {
+    "id": 1380,
+    "confidence": "high"
+  },
+  "Жимолость": {
+    "id": 1181,
+    "confidence": "high"
+  },
+  "Клубника": {
+    "id": 1271,
+    "confidence": "high"
+  },
+  "Сахар": {
+    "id": 1701,
+    "confidence": "high"
+  },
+  "Авокадо": {
+    "id": 1014,
+    "confidence": "high"
+  },
+  "Соевый соус": {
+    "id": 1779,
+    "confidence": "high"
+  },
+  "Тыква": {
+    "id": 1880,
+    "confidence": "high"
+  },
+  "Курага": {
+    "id": 1334,
+    "confidence": "high"
+  },
+  "Лимоны": {
+    "id": 159020,
+    "confidence": "high"
+  },
+  "Творог": {
+    "id": 1843,
+    "confidence": "high"
+  },
+  "Яичные желтки": {
+    "id": 1176,
+    "confidence": "high"
+  },
+  "Сливочное масло": {
+    "id": 1416,
+    "confidence": "high"
+  },
+  "Мёд": {
+    "id": 1429,
+    "confidence": "high"
+  },
+  "Апельсиновая цедра": {
+    "id": 1949,
+    "confidence": "high"
+  },
+  "Ванилин": {
+    "id": 1083,
+    "confidence": "high"
+  },
+  "Разрыхлитель": {
+    "id": 1655,
+    "confidence": "high"
+  },
+  "Пшеничная мука": {
+    "id": 1473,
+    "confidence": "high"
+  },
+  "Сахарная пудра": {
+    "id": 1708,
+    "confidence": "high"
+  },
+  "Вода": {
+    "id": 137518,
+    "confidence": "high"
+  },
+  "Апельсиновый сок": {
+    "id": 15138,
+    "confidence": "high"
+  },
+  "Фарш индейки": {
+    "id": 128616,
+    "confidence": "high"
+  },
+  "Твёрдый сыр": {
+    "id": 12851,
+    "confidence": "high"
+  },
+  "Белый хлеб": {
+    "id": 1061,
+    "confidence": "high"
+  },
+  "Куриные яйца": {
+    "id": 2004,
+    "confidence": "high"
+  },
+  "Перец черный молотый": {
+    "id": 1589,
+    "confidence": "high"
+  },
+  "Свиное сердце": {
+    "id": 1733,
+    "confidence": "high"
+  },
+  "Лук репчатый": {
+    "id": 1372,
+    "confidence": "high"
+  },
+  "Чеснок": {
+    "id": 1971,
+    "confidence": "high"
+  },
+  "Сметана": {
+    "id": 1770,
+    "confidence": "high"
+  },
+  "Специи сухие": {
+    "id": 1804,
+    "confidence": "high"
+  },
+  "Зелень": {
+    "id": 1192,
+    "confidence": "high"
+  },
+  "Свекла": {
+    "id": 1711,
+    "confidence": "high"
+  },
+  "Моцарелла": {
+    "id": 1459,
+    "confidence": "high"
+  },
+  "Руккола": {
+    "id": 1684,
+    "confidence": "high"
+  },
+  "Кунжут": {
+    "id": 1332,
+    "confidence": "high"
+  },
+  "Оливковое масло": {
+    "id": 1411,
+    "confidence": "high"
+  },
+  "Винный уксус белый": {
+    "id": 13133,
+    "confidence": "high"
+  },
+  "Креветки": {
+    "id": 1309,
+    "confidence": "high"
+  },
+  "Чечевица": {
+    "id": 1972,
+    "confidence": "high"
+  },
+  "Поваренная соль": {
+    "id": 51000,
+    "confidence": "high"
+  },
+  "Сливки": {
+    "id": 1761,
+    "confidence": "high"
+  },
+  "Спагетти": {
+    "id": 1801,
+    "confidence": "high"
+  },
+  "Перец": {
+    "id": 1572,
+    "confidence": "high"
+  },
+  "Курица": {
+    "id": 1336,
+    "confidence": "high"
+  },
+  "Маринованные огурцы": {
+    "id": 1509,
+    "confidence": "high"
+  },
+  "Помидоры": {
+    "id": 57246,
+    "confidence": "high"
+  },
+  "Молоко": {
+    "id": 1441,
+    "confidence": "high"
+  },
+  "Кофе растворимый": {
+    "id": 1301,
+    "confidence": "high"
+  },
+  "Бананы": {
+    "id": 1045,
+    "confidence": "high"
+  },
+  "Шоколад": {
+    "id": 12786,
+    "confidence": "high"
+  },
+  "Кардамон": {
+    "id": 1248,
+    "confidence": "high"
+  },
+  "Мускатный орех": {
+    "id": 1527,
+    "confidence": "high"
+  },
+  "Шампиньоны": {
+    "id": 1977,
+    "confidence": "high"
+  },
+  "Куриное филе": {
+    "id": 1910,
+    "confidence": "high"
+  },
+  "Картофельный крахмал": {
+    "id": 29026,
+    "confidence": "high"
+  },
+  "Куркума": {
+    "id": 1338,
+    "confidence": "high"
+  },
+  "Капуста": {
+    "id": 1231,
+    "confidence": "high"
+  },
+  "Столовый уксус": {
+    "id": 1885,
+    "confidence": "high"
+  },
+  "Фарш свинина говядина": {
+    "id": 50613,
+    "confidence": "high"
+  },
+  "Фарш мясной": {
+    "id": 1898,
+    "confidence": "high"
+  },
+  "Рис": {
+    "id": 1674,
+    "confidence": "high"
+  },
+  "Молотый кориандр": {
+    "id": 1295,
+    "confidence": "high"
+  },
+  "Смесь перцев молотых": {
+    "id": 1767,
+    "confidence": "high"
+  },
+  "Замороженные ягоды": {
+    "id": 2000,
+    "confidence": "high"
+  },
+  "Овсяные хлопья": {
+    "id": 1939,
+    "confidence": "high"
+  },
+  "Стейк из тунца": {
+    "id": 64776,
+    "confidence": "high"
+  },
+  "Перец красный молотый": {
+    "id": 1572,
+    "confidence": "high"
+  },
+  "Лапша": {
+    "id": 1346,
+    "confidence": "high"
+  },
+  "Зелёный горошек": {
+    "id": 62035,
+    "confidence": "high"
+  },
+  "Сардины": {
+    "id": 18388,
+    "confidence": "high"
+  },
+  "Соленые огурцы": {
+    "id": 9156,
+    "confidence": "high"
+  },
+  "Сухие дрожжи": {
+    "id": 1817,
+    "confidence": "high"
+  },
+  "Овсяная мука": {
+    "id": 279138,
+    "confidence": "high"
+  },
+  "Арахисовая паста": {
+    "id": 1551,
+    "confidence": "high"
+  },
+  "Черная смородина": {
+    "id": 174269,
+    "confidence": "high"
+  },
+  "Кефир": {
+    "id": 1262,
+    "confidence": "high"
+  },
+  "Сода": {
+    "id": 15398,
+    "confidence": "high"
+  },
+  "Молотая корица": {
+    "id": 10972,
+    "confidence": "high"
+  },
+  "Маргарин": {
+    "id": 1392,
+    "confidence": "high"
+  },
+  "Джем": {
+    "id": 1158,
+    "confidence": "high"
+  },
+  "Пармезан": {
+    "id": 1549,
+    "confidence": "high"
+  },
+  "Помидоры черри": {
+    "id": 1625,
+    "confidence": "high"
+  },
+  "Базилик": {
+    "id": 1038,
+    "confidence": "high"
+  },
+  "Опята": {
+    "id": 1524,
+    "confidence": "high"
+  },
+  "Яблоки": {
+    "id": 16462,
+    "confidence": "high"
+  },
+  "Грецкие орехи": {
+    "id": 1141,
+    "confidence": "high"
+  },
+  "Перец горошком": {
+    "id": 1588,
+    "confidence": "high"
+  },
+  "Лавровый лист": {
+    "id": 180840,
+    "confidence": "high"
+  },
+  "Сало": {
+    "id": 1698,
+    "confidence": "high"
+  },
+  "Мясные полуфабрикаты": {
+    "id": 1619,
+    "confidence": "high"
+  },
+  "Копчёный сыр": {
+    "id": 187116,
+    "confidence": "high"
+  },
+  "Болгарский перец": {
+    "id": 1069,
+    "confidence": "high"
+  },
+  "Тилапия": {
+    "id": 1861,
+    "confidence": "high"
+  },
+  "Плавленый сыр": {
+    "id": 1828,
+    "confidence": "high"
+  },
+  "Коньяк": {
+    "id": 1292,
+    "confidence": "high"
+  },
+  "Изюм": {
+    "id": 1200,
+    "confidence": "high"
+  },
+  "Клюква": {
+    "id": 1272,
+    "confidence": "high"
+  },
+  "Миндаль": {
+    "id": 1433,
+    "confidence": "high"
+  },
+  "Ванильный сахар": {
+    "id": 1702,
+    "confidence": "high"
+  },
+  "Копченая курица": {
+    "id": 1336,
+    "confidence": "high"
+  },
+  "Яблочный уксус": {
+    "id": 1885,
+    "confidence": "high"
+  },
+  "Кинза, кориандр": {
+    "id": 1266,
+    "confidence": "high"
+  },
+  "Подсолнечное масло": {
+    "id": 1616,
+    "confidence": "high"
+  },
+  "Кумкват": {
+    "id": 1331,
+    "confidence": "high"
+  },
+  "Баранина": {
+    "id": 1047,
+    "confidence": "high"
+  },
+  "Свинина": {
+    "id": 1714,
+    "confidence": "high"
+  },
+  "Утка": {
+    "id": 1893,
+    "confidence": "high"
+  },
+  "Говядина": {
+    "id": 1125,
+    "confidence": "high"
+  },
+  "Капуста белокочанная": {
+    "id": 1231,
+    "confidence": "high"
+  },
+  "Капуста квашеная": {
+    "id": 1233,
+    "confidence": "high"
+  },
+  "Сосиски": {
+    "id": 422787,
+    "confidence": "high"
+  },
+  "Томатная паста": {
+    "id": 1866,
+    "confidence": "high"
+  },
+  "Фасоль консервированная": {
+    "id": 1902,
+    "confidence": "high"
+  },
+  "Копченая колбаса": {
+    "id": 25288,
+    "confidence": "high"
+  },
+  "Сухарики": {
+    "id": 1816,
+    "confidence": "high"
+  },
+  "Яичные белки": {
+    "id": 148488,
+    "confidence": "high"
+  },
+  "Какао": {
+    "id": 1214,
+    "confidence": "high"
+  },
+  "Уксус": {
+    "id": 1885,
+    "confidence": "high"
+  },
+  "Сливки жирные": {
+    "id": 1761,
+    "confidence": "high"
+  },
+  "Помидоры зеленые": {
+    "id": 1621,
+    "confidence": "high"
+  },
+  "Петрушка": {
+    "id": 1595,
+    "confidence": "high"
+  },
+  "С хреном": {
+    "id": 1946,
+    "confidence": "high"
+  },
+  "Корень хрена": {
+    "id": 124115,
+    "confidence": "high"
+  },
+  "Листья смородины": {
+    "id": 1362,
+    "confidence": "high"
+  },
+  "Листья вишни": {
+    "id": 17452,
+    "confidence": "high"
+  },
+  "Малина": {
+    "id": 1385,
+    "confidence": "high"
+  },
+  "Перец острый стручковый": {
+    "id": 244996,
+    "confidence": "high"
+  },
+  "Горчица": {
+    "id": 1133,
+    "confidence": "high"
+  },
+  "Баклажаны": {
+    "id": 404429,
+    "confidence": "high"
+  },
+  "Перец чили": {
+    "id": 1590,
+    "confidence": "high"
+  },
+  "Свиные уши": {
+    "id": 110167,
+    "confidence": "high"
+  },
+  "Смесь трав": {
+    "id": 55213,
+    "confidence": "high"
+  },
+  "Скумбрия": {
+    "id": 1758,
+    "confidence": "high"
+  },
+  "Гвоздика": {
+    "id": 1121,
+    "confidence": "high"
+  },
+  "Рулька свиная": {
+    "id": 1686,
+    "confidence": "high"
+  },
+  "Пиво": {
+    "id": 15494,
+    "confidence": "high"
+  },
+  "Дрожжи": {
+    "id": 1165,
+    "confidence": "high"
+  },
+  "Хлебное тесто": {
+    "id": 145107,
+    "confidence": "high"
+  },
+  "Печень": {
+    "id": 1603,
+    "confidence": "high"
+  },
+  "Почки бараньи": {
+    "id": 1635,
+    "confidence": "high"
+  },
+  "Готовое песочное печенье": {
+    "id": 13401,
+    "confidence": "high"
+  },
+  "Печенье": {
+    "id": 1606,
+    "confidence": "high"
+  },
+  "Творожный сыр": {
+    "id": 1833,
+    "confidence": "high"
+  },
+  "Мойва": {
+    "id": 1439,
+    "confidence": "high"
+  },
+  "Лимонный сок": {
+    "id": 1784,
+    "confidence": "high"
+  },
+  "Птитим": {
+    "id": 23004,
+    "confidence": "high"
+  },
+  "Морской гребешок": {
+    "id": 1138,
+    "confidence": "high"
+  },
+  "Замороженные овощи": {
+    "id": 1508,
+    "confidence": "high"
+  },
+  "Тимьян, чабрец": {
+    "id": 1862,
+    "confidence": "high"
+  },
+  "Розмарин": {
+    "id": 1680,
+    "confidence": "high"
+  },
+  "Брынза": {
+    "id": 1076,
+    "confidence": "high"
+  },
+  "Панировочные сухари": {
+    "id": 1815,
+    "confidence": "high"
+  },
+  "Редька": {
+    "id": 1670,
+    "confidence": "high"
+  },
+  "Печень говяжья": {
+    "id": 1597,
+    "confidence": "high"
+  },
+  "Спирт": {
+    "id": 19288,
+    "confidence": "high"
+  },
+  "Рыбный фарш": {
+    "id": 1899,
+    "confidence": "high"
+  },
+  "Томатный сок": {
+    "id": 15473,
+    "confidence": "high"
+  },
+  "Березовый сок": {
+    "id": 1782,
+    "confidence": "high"
+  },
+  "Черный хлеб": {
+    "id": 1930,
+    "confidence": "high"
+  },
+  "Мягкий сыр": {
+    "id": 343339,
+    "confidence": "high"
+  },
+  "Кукуруза консервированная": {
+    "id": 1328,
+    "confidence": "high"
+  },
+  "Оливки": {
+    "id": 1522,
+    "confidence": "high"
+  },
+  "Маслины": {
+    "id": 1399,
+    "confidence": "high"
+  },
+  "Листья салата": {
+    "id": 1363,
+    "confidence": "high"
+  },
+  "Манка": {
+    "id": 1320,
+    "confidence": "high"
+  },
+  "Корица": {
+    "id": 1296,
+    "confidence": "high"
+  },
+  "Рыбные консервы": {
+    "id": 1289,
+    "confidence": "high"
+  },
+  "Пангасиус": {
+    "id": 1542,
+    "confidence": "high"
+  },
+  "Чесночный порошок": {
+    "id": 1632,
+    "confidence": "high"
+  },
+  "Лук-шалот": {
+    "id": 1375,
+    "confidence": "high"
+  },
+  "Фасоль красная": {
+    "id": 1901,
+    "confidence": "high"
+  },
+  "Зелень кинзы": {
+    "id": 1266,
+    "confidence": "high"
+  },
+  "Варенье": {
+    "id": 1088,
+    "confidence": "high"
+  },
+  "Чай": {
+    "id": 12134,
+    "confidence": "high"
+  },
+  "Печень свиная": {
+    "id": 1603,
+    "confidence": "high"
+  },
+  "Мясные субпродукты": {
+    "id": 1809,
+    "confidence": "high"
+  },
+  "Сердце говяжье": {
+    "id": 1733,
+    "confidence": "high"
+  },
+  "Горький шоколад": {
+    "id": 12786,
+    "confidence": "high"
+  },
+  "Черника": {
+    "id": 1969,
+    "confidence": "high"
+  },
+  "Крахмал": {
+    "id": 1306,
+    "confidence": "high"
+  },
+  "Йогурт": {
+    "id": 1212,
+    "confidence": "high"
+  },
+  "Кетчуп": {
+    "id": 1260,
+    "confidence": "high"
+  },
+  "Бульон": {
+    "id": 14082,
+    "confidence": "high"
+  },
+  "Желатин": {
+    "id": 1172,
+    "confidence": "high"
+  },
+  "Паприка": {
+    "id": 1546,
+    "confidence": "high"
+  },
+  "Индейка": {
+    "id": 1208,
+    "confidence": "high"
+  },
+  "Итальянские травы": {
+    "id": 90646,
+    "confidence": "high"
+  },
+  "Черноплодная рябина": {
+    "id": 1689,
+    "confidence": "high"
+  },
+  "Водка": {
+    "id": 1116,
+    "confidence": "high"
+  },
+  "Лимонная кислота": {
+    "id": 314881,
+    "confidence": "high"
+  },
+  "Имбирь": {
+    "id": 1207,
+    "confidence": "high"
+  },
+  "Куриные грудки": {
+    "id": 54441,
+    "confidence": "high"
+  },
+  "Соус, паста": {
+    "id": 1793,
+    "confidence": "high"
+  },
+  "Стейк из горбуши": {
+    "id": 294933,
+    "confidence": "high"
+  },
+  "Темный шоколад": {
+    "id": 10516,
+    "confidence": "high"
+  },
+  "Коричневый сахар": {
+    "id": 1701,
+    "confidence": "high"
+  },
+  "Молочный шоколад": {
+    "id": 11585,
+    "confidence": "high"
+  },
+  "Белый шоколад": {
+    "id": 96797,
+    "confidence": "high"
+  },
+  "Кулинарный жир": {
+    "id": 180237,
+    "confidence": "high"
+  },
+  "Молодые кабачки": {
+    "id": 1213,
+    "confidence": "high"
+  },
+  "Цветная капуста": {
+    "id": 12929,
+    "confidence": "high"
+  },
+  "Приправа Магги": {
+    "id": 253225,
+    "confidence": "high"
+  },
+  "Куриный фарш": {
+    "id": 1895,
+    "confidence": "high"
+  },
+  "Куриная печень": {
+    "id": 1603,
+    "confidence": "high"
+  },
+  "Говяжий фарш": {
+    "id": 10959,
+    "confidence": "high"
+  },
+  "Куриный бульон": {
+    "id": 14082,
+    "confidence": "high"
+  },
+  "Мак пищевой": {
+    "id": 1383,
+    "confidence": "high"
+  },
+  "Лапша Удон": {
+    "id": 429393,
+    "confidence": "high"
+  },
+  "Соус чили": {
+    "id": 11573,
+    "confidence": "high"
+  },
+  "Кролик": {
+    "id": 1314,
+    "confidence": "high"
+  },
+  "Корень сельдерея": {
+    "id": 266683,
+    "confidence": "high"
+  },
+  "Перец острый молотый": {
+    "id": 1572,
+    "confidence": "high"
+  },
+  "Фасоль": {
+    "id": 1901,
+    "confidence": "high"
+  },
+  "Кукурузный крахмал": {
+    "id": 3528,
+    "confidence": "high"
+  },
+  "Минтай": {
+    "id": 1436,
+    "confidence": "high"
+  },
+  "Вареная колбаса": {
+    "id": 1089,
+    "confidence": "high"
+  },
+  "Соевое мясо": {
+    "id": 284809,
+    "confidence": "high"
+  },
+  "Копченые окорочка": {
+    "id": 1335,
+    "confidence": "high"
+  },
+  "Огурцы": {
+    "id": 1513,
+    "confidence": "high"
+  },
+  "Гвоздичный перец (душистый перец)": {
+    "id": 1576,
+    "confidence": "high"
+  },
+  "Лаваш тонкий": {
+    "id": 1342,
+    "confidence": "high"
+  },
+  "Кабачки": {
+    "id": 1213,
+    "confidence": "high"
+  },
+  "Душистый перец": {
+    "id": 266407,
+    "confidence": "high"
+  },
+  "Куриные бедрышки": {
+    "id": 1055,
+    "confidence": "high"
+  },
+  "Специи, приправы, пряности": {
+    "id": 1804,
+    "confidence": "high"
+  },
+  "Вустерский соус": {
+    "id": 252900,
+    "confidence": "high"
+  },
+  "Брокколи": {
+    "id": 1074,
+    "confidence": "high"
+  },
+  "Орегано": {
+    "id": 1525,
+    "confidence": "high"
+  },
+  "Сок лайма": {
+    "id": 611070,
+    "confidence": "high"
+  },
+  "Горбуша": {
+    "id": 1129,
+    "confidence": "high"
+  },
+  "Лук-порей": {
+    "id": 1374,
+    "confidence": "high"
+  },
+  "Свиные ребрышки": {
+    "id": 160609,
+    "confidence": "high"
+  },
+  "Чернослив": {
+    "id": 1970,
+    "confidence": "high"
+  },
+  "Тунец консервированный": {
+    "id": 1878,
+    "confidence": "high"
+  },
+  "Листья дуба": {
+    "id": 17452,
+    "confidence": "high"
+  },
+  "Тархун, эстрагон": {
+    "id": 1842,
+    "confidence": "high"
+  },
+  "Сельдерей": {
+    "id": 12712,
+    "confidence": "high"
+  },
+  "Виноградные улитки": {
+    "id": 1357,
+    "confidence": "low",
+    "suggested_name": "Лист виноградный",
+    "score": 85
+  },
+  "Лед": {
+    "id": 177703,
+    "confidence": "high"
+  },
+  "Ветчина": {
+    "id": 1095,
+    "confidence": "high"
+  },
+  "Тыквенное масло": {
+    "id": 125290,
+    "confidence": "high"
+  },
+  "Китайская лапша быстрого приготовления": {
+    "id": 1346,
+    "confidence": "high"
+  },
+  "Колбаса": {
+    "id": 1280,
+    "confidence": "high"
+  },
+  "Кукурузная крупа": {
+    "id": 15958,
+    "confidence": "high"
+  },
+  "Сулугуни": {
+    "id": 1831,
+    "confidence": "high"
+  },
+  "Гранат": {
+    "id": 1136,
+    "confidence": "high"
+  },
+  "Тушенка": {
+    "id": 1879,
+    "confidence": "high"
+  },
+  "Красная рыба": {
+    "id": 84453,
+    "confidence": "high"
+  },
+  "Тмин": {
+    "id": 1864,
+    "confidence": "high"
+  },
+  "Фрукты": {
+    "id": 1921,
+    "confidence": "high"
+  },
+  "Вино белое": {
+    "id": 1100,
+    "confidence": "high"
+  },
+  "Жидкий дым": {
+    "id": 447646,
+    "confidence": "high"
+  },
+  "Кишки": {
+    "id": 1269,
+    "confidence": "high"
+  },
+  "Щука": {
+    "id": 1993,
+    "confidence": "high"
+  },
+  "Хмели-сунели": {
+    "id": 1945,
+    "confidence": "high"
+  },
+  "Сливы": {
+    "id": 112247,
+    "confidence": "high"
+  },
+  "Персики": {
+    "id": 36774,
+    "confidence": "high"
+  },
+  "Пекинская капуста": {
+    "id": 1238,
+    "confidence": "high"
+  },
+  "Кокосовая стружка": {
+    "id": 1277,
+    "confidence": "high"
+  },
+  "Рикотта": {
+    "id": 1673,
+    "confidence": "high"
+  },
+  "Цукаты": {
+    "id": 1956,
+    "confidence": "high"
+  },
+  "Лимонная цедра": {
+    "id": 10148,
+    "confidence": "high"
+  },
+  "Пресное тесто": {
+    "id": 1855,
+    "confidence": "high"
+  },
+  "Дуриан": {
+    "id": 2045,
+    "confidence": "high"
+  },
+  "Лайм": {
+    "id": 1344,
+    "confidence": "high"
+  },
+  "Кокосовое молоко": {
+    "id": 14063,
+    "confidence": "high"
+  },
+  "Шпинат": {
+    "id": 1990,
+    "confidence": "high"
+  },
+  "Ананасы": {
+    "id": 147455,
+    "confidence": "high"
+  },
+  "Хлеб": {
+    "id": 1930,
+    "confidence": "high"
+  },
+  "Камбала": {
+    "id": 1227,
+    "confidence": "high"
+  },
+  "Кукурузная мука": {
+    "id": 114461,
+    "confidence": "high"
+  },
+  "Рисовая лапша": {
+    "id": 25060,
+    "confidence": "high"
+  },
+  "Желе": {
+    "id": 1174,
+    "confidence": "high"
+  },
+  "Сироп": {
+    "id": 1736,
+    "confidence": "high"
+  },
+  "Ягоды": {
+    "id": 2000,
+    "confidence": "high"
+  },
+  "Куриные окорочка": {
+    "id": 1335,
+    "confidence": "high"
+  },
+  "Стебель сельдерея": {
+    "id": 12712,
+    "confidence": "high"
+  },
+  "Ванильный экстракт": {
+    "id": 7242,
+    "confidence": "high"
+  },
+  "Мелисса": {
+    "id": 1431,
+    "confidence": "high"
+  },
+  "Зеленый чай": {
+    "id": 10166,
+    "confidence": "high"
+  },
+  "Сгущенное молоко": {
+    "id": 1446,
+    "confidence": "high"
+  },
+  "Камамбер": {
+    "id": 16154,
+    "confidence": "high"
+  },
+  "Кислое молоко": {
+    "id": 1441,
+    "confidence": "high"
+  },
+  "Готовое слоеное дрожжевое тесто": {
+    "id": 1856,
+    "confidence": "high"
+  },
+  "Ром": {
+    "id": 1681,
+    "confidence": "high"
+  },
+  "Гречка": {
+    "id": 170950,
+    "confidence": "high"
+  },
+  "Дижонская горчица": {
+    "id": 35660,
+    "confidence": "high"
+  },
+  "Мармелад": {
+    "id": 1394,
+    "confidence": "high"
+  },
+  "Вареная сгущенка": {
+    "id": 1716,
+    "confidence": "high"
+  },
+  "Мясо лося": {
+    "id": 464071,
+    "confidence": "high"
+  },
+  "Куриные ножки": {
+    "id": 367840,
+    "confidence": "high"
+  },
+  "Карри": {
+    "id": 1250,
+    "confidence": "high"
+  },
+  "Крабовые палочки": {
+    "id": 1304,
+    "confidence": "high"
+  },
+  "Бекон": {
+    "id": 1058,
+    "confidence": "high"
+  },
+  "Уцхо-сунели": {
+    "id": 1894,
+    "confidence": "high"
+  },
+  "Фундук": {
+    "id": 1922,
+    "confidence": "high"
+  },
+  "Мята": {
+    "id": 1490,
+    "confidence": "high"
+  },
+  "Икра красная": {
+    "id": 1202,
+    "confidence": "high"
+  },
+  "Черный чай": {
+    "id": 12072,
+    "confidence": "high"
+  },
+  "Макароны": {
+    "id": 16329,
+    "confidence": "high"
+  },
+  "Кокосовое масло": {
+    "id": 12918,
+    "confidence": "high"
+  },
+  "Вяленые помидоры": {
+    "id": 69033,
+    "confidence": "high"
+  },
+  "Каперсы": {
+    "id": 1230,
+    "confidence": "high"
+  },
+  "Красная рябина": {
+    "id": 1688,
+    "confidence": "high"
+  },
+  "Рисовая бумага": {
+    "id": 1678,
+    "confidence": "high"
+  },
+  "Рисовый уксус": {
+    "id": 14252,
+    "confidence": "high"
+  },
+  "Кунжутное масло": {
+    "id": 17448,
+    "confidence": "high"
+  },
+  "Каштаны": {
+    "id": 191273,
+    "confidence": "high"
+  },
+  "Маскарпоне": {
+    "id": 1398,
+    "confidence": "high"
+  },
+  "Ваниль": {
+    "id": 1084,
+    "confidence": "high"
+  },
+  "Перепелиные яйца": {
+    "id": 1571,
+    "confidence": "high"
+  },
+  "Газировка": {
+    "id": 272029,
+    "confidence": "high"
+  },
+  "Виноград": {
+    "id": 1112,
+    "confidence": "high"
+  },
+  "Порошок имбиря": {
+    "id": 1207,
+    "confidence": "high"
+  },
+  "Перловка": {
+    "id": 1322,
+    "confidence": "high"
+  },
+  "Рыба": {
+    "id": 1687,
+    "confidence": "high"
+  },
+  "Замороженные мидии": {
+    "id": 1432,
+    "confidence": "high"
+  },
+  "Бальзамический уксус": {
+    "id": 13763,
+    "confidence": "high"
+  },
+  "Молодая капуста": {
+    "id": 14627,
+    "confidence": "high"
+  },
+  "Сушеные яблоки": {
+    "id": 85786,
+    "confidence": "high"
+  },
+  "Арахис": {
+    "id": 1027,
+    "confidence": "high"
+  },
+  "Семечки подсолнечника": {
+    "id": 37821,
+    "confidence": "high"
+  },
+  "Телятина": {
+    "id": 1849,
+    "confidence": "high"
+  },
+  "Кофе молотый": {
+    "id": 15147,
+    "confidence": "high"
+  },
+  "Замороженная вишня": {
+    "id": 1114,
+    "confidence": "high"
+  },
+  "Пикша": {
+    "id": 47118,
+    "confidence": "high"
+  },
+  "Сушеные помидоры": {
+    "id": 127609,
+    "confidence": "high"
+  },
+  "Копченые ребрышки": {
+    "id": 160609,
+    "confidence": "high"
+  },
+  "Сушёные грибы": {
+    "id": 148877,
+    "confidence": "high"
+  },
+  "Красная чечевица": {
+    "id": 54893,
+    "confidence": "high"
+  },
+  "Корень петрушки": {
+    "id": 205674,
+    "confidence": "high"
+  },
+  "Овощной бульон": {
+    "id": 14062,
+    "confidence": "high"
+  },
+  "Свиные ножки": {
+    "id": 367840,
+    "confidence": "high"
+  },
+  "Кальмар тушка": {
+    "id": 1225,
+    "confidence": "high"
+  },
+  "Слоёное тесто": {
+    "id": 1764,
+    "confidence": "high"
+  },
+  "Грудка индейки": {
+    "id": 118781,
+    "confidence": "high"
+  },
+  "Корейская морковь": {
+    "id": 401674,
+    "confidence": "high"
+  },
+  "Маслята": {
+    "id": 1423,
+    "confidence": "high"
+  },
+  "Коржи готовые": {
+    "id": 386415,
+    "confidence": "high"
+  },
+  "Пищевой краситель": {
+    "id": 91217,
+    "confidence": "high"
+  },
+  "Кофе": {
+    "id": 15147,
+    "confidence": "high"
+  },
+  "Сахарозаменитель": {
+    "id": 196852,
+    "confidence": "high"
+  },
+  "Горбуша консервированная": {
+    "id": 1129,
+    "confidence": "high"
+  },
+  "Топленое масло": {
+    "id": 18737,
+    "confidence": "high"
+  },
+  "Сухофрукты": {
+    "id": 1818,
+    "confidence": "high"
+  },
+  "Сыр любой": {
+    "id": 1820,
+    "confidence": "high"
+  },
+  "Морская соль": {
+    "id": 1791,
+    "confidence": "high"
+  },
+  "Филе индейки": {
+    "id": 1911,
+    "confidence": "high"
+  },
+  "Сливочный сыр": {
+    "id": 11340,
+    "confidence": "high"
+  },
+  "Черемша": {
+    "id": 1967,
+    "confidence": "high"
+  },
+  "Обезжиренные сливки": {
+    "id": 2922,
+    "confidence": "high"
+  },
+  "Пшено": {
+    "id": 1647,
+    "confidence": "high"
+  },
+  "Коренья": {
+    "id": 1294,
+    "confidence": "high"
+  },
+  "Уксусная эссенция": {
+    "id": 1886,
+    "confidence": "high"
+  },
+  "Сухое молоко": {
+    "id": 440639,
+    "confidence": "high"
+  },
+  "Крабовое мясо": {
+    "id": 1303,
+    "confidence": "high"
+  },
+  "Ржаная мука": {
+    "id": 29016,
+    "confidence": "high"
+  },
+  "Солод": {
+    "id": 91564,
+    "confidence": "high"
+  },
+  "Редька белая": {
+    "id": 1670,
+    "confidence": "high"
+  },
+  "Вишня": {
+    "id": 1114,
+    "confidence": "high"
+  },
+  "Киви": {
+    "id": 1263,
+    "confidence": "high"
+  },
+  "Мастика": {
+    "id": 1424,
+    "confidence": "high"
+  },
+  "Кондитерская посыпка": {
+    "id": 207507,
+    "confidence": "high"
+  },
+  "Окорок свиной": {
+    "id": 1515,
+    "confidence": "high"
+  },
+  "Вино красное": {
+    "id": 1100,
+    "confidence": "high"
+  },
+  "Шпроты": {
+    "id": 1991,
+    "confidence": "high"
+  },
+  "Батон": {
+    "id": 1053,
+    "confidence": "high"
+  },
+  "Горчица готовая": {
+    "id": 1133,
+    "confidence": "high"
+  },
+  "Полба": {
+    "id": 1618,
+    "confidence": "high"
+  },
+  "Смалец": {
+    "id": 1765,
+    "confidence": "high"
+  },
+  "Черешня": {
+    "id": 1968,
+    "confidence": "high"
+  },
+  "Фисташки": {
+    "id": 1916,
+    "confidence": "high"
+  },
+  "Окунь": {
+    "id": 1517,
+    "confidence": "high"
+  },
+  "Пропаренный рис": {
+    "id": 267992,
+    "confidence": "high"
+  },
+  "Булгур": {
+    "id": 1080,
+    "confidence": "high"
+  },
+  "Почки": {
+    "id": 1635,
+    "confidence": "high"
+  },
+  "Лосось": {
+    "id": 1366,
+    "confidence": "high"
+  },
+  "Минеральная вода": {
+    "id": 13996,
+    "confidence": "high"
+  },
+  "Свежие дрожжи": {
+    "id": 1165,
+    "confidence": "high"
+  },
+  "Корнишоны": {
+    "id": 1297,
+    "confidence": "high"
+  },
+  "Апельсины": {
+    "id": 16654,
+    "confidence": "high"
+  },
+  "Филе минтая": {
+    "id": 49188,
+    "confidence": "high"
+  },
+  "Маршмеллоу": {
+    "id": 1397,
+    "confidence": "high"
+  },
+  "Козье молоко": {
+    "id": 16604,
+    "confidence": "high"
+  },
+  "Готовая закваска": {
+    "id": 1188,
+    "confidence": "high"
+  },
+  "Кольца кальмара": {
+    "id": 150045,
+    "confidence": "high"
+  },
+  "Яблочный сок": {
+    "id": 1999,
+    "confidence": "high"
+  },
+  "Мандарины": {
+    "id": 266714,
+    "confidence": "high"
+  },
+  "Брусника": {
+    "id": 1075,
+    "confidence": "high"
+  },
+  "Мясо": {
+    "id": 1486,
+    "confidence": "high"
+  },
+  "Фасоль стручковая зеленая": {
+    "id": 1904,
+    "confidence": "high"
+  },
+  "Соус Терияки": {
+    "id": 16995,
+    "confidence": "high"
+  },
+  "Розмарин сухой": {
+    "id": 101763,
+    "confidence": "high"
+  },
+  "Бадьян": {
+    "id": 1037,
+    "confidence": "high"
+  },
+  "Палочка корицы": {
+    "id": 411582,
+    "confidence": "high"
+  },
+  "Замороженная мексиканская смесь": {
+    "id": 171002,
+    "confidence": "high"
+  },
+  "Зира": {
+    "id": 1197,
+    "confidence": "high"
+  },
+  "Куриные желудки": {
+    "id": 1179,
+    "confidence": "high"
+  },
+  "Консервированные шампиньоны": {
+    "id": 1977,
+    "confidence": "high"
+  },
+  "Пшеничная цельнозерновая мука": {
+    "id": 2736,
+    "confidence": "high"
+  },
+  "Рис басмати": {
+    "id": 10806,
+    "confidence": "high"
+  },
+  "Мясо страуса": {
+    "id": 8237,
+    "confidence": "high"
+  },
+  "Кровяная колбаса": {
+    "id": 5407,
+    "confidence": "high"
+  },
+  "Жир любой": {
+    "id": 1182,
+    "confidence": "high"
+  },
+  "Говяжья вырезка": {
+    "id": 220339,
+    "confidence": "high"
+  },
+  "Груши": {
+    "id": 114154,
+    "confidence": "high"
+  },
+  "Говяжьи ребрышки": {
+    "id": 160609,
+    "confidence": "high"
+  },
+  "Повидло": {
+    "id": 1614,
+    "confidence": "high"
+  },
+  "Белый перец": {
+    "id": 1572,
+    "confidence": "high"
+  },
+  "Печенье Крекер": {
+    "id": 362252,
+    "confidence": "high"
+  },
+  "Макаронные изделия": {
+    "id": 1384,
+    "confidence": "high"
+  },
+  "Орегано сухой": {
+    "id": 1525,
+    "confidence": "high"
+  },
+  "Минтай консервированный": {
+    "id": 1436,
+    "confidence": "high"
+  },
+  "Шелковица": {
+    "id": 1981,
+    "confidence": "high"
+  },
+  "Бараньи ребрышки": {
+    "id": 160609,
+    "confidence": "high"
+  },
+  "Кукуруза": {
+    "id": 1328,
+    "confidence": "high"
+  },
+  "Грибы маринованные": {
+    "id": 1147,
+    "confidence": "high"
+  },
+  "Горох": {
+    "id": 1131,
+    "confidence": "high"
+  },
+  "Печень щуки": {
+    "id": 464480,
+    "confidence": "high"
+  },
+  "Шеи индейки": {
+    "id": 4888,
+    "confidence": "high"
+  },
+  "Квасное сусло": {
+    "id": 1813,
+    "confidence": "high"
+  },
+  "Вешенки": {
+    "id": 1096,
+    "confidence": "high"
+  },
+  "Макароны гнезда": {
+    "id": 16329,
+    "confidence": "high"
+  },
+  "Пельмени готовые": {
+    "id": 1568,
+    "confidence": "high"
+  },
+  "Алыча": {
+    "id": 1021,
+    "confidence": "high"
+  },
+  "Готовый паштет": {
+    "id": 1565,
+    "confidence": "high"
+  },
+  "Буженина": {
+    "id": 1079,
+    "confidence": "high"
+  },
+  "Соус песто": {
+    "id": 29417,
+    "confidence": "high"
+  },
+  "Форель": {
+    "id": 1917,
+    "confidence": "high"
+  },
+  "Вермишель": {
+    "id": 1093,
+    "confidence": "high"
+  },
+  "Загуститель": {
+    "id": 1186,
+    "confidence": "high"
+  },
+  "Куриные сердечки": {
+    "id": 1732,
+    "confidence": "high"
+  },
+  "Баранья нога": {
+    "id": 1501,
+    "confidence": "high"
+  },
+  "Розмарин свежий": {
+    "id": 1680,
+    "confidence": "high"
+  },
+  "Нори": {
+    "id": 54377,
+    "confidence": "high"
+  },
+  "Сухие сливки": {
+    "id": 7669,
+    "confidence": "high"
+  },
+  "Сладкий рис": {
+    "id": 32962,
+    "confidence": "high"
+  },
+  "Филе говядины": {
+    "id": 47365,
+    "confidence": "high"
+  },
+  "Цукини": {
+    "id": 294101,
+    "confidence": "high"
+  },
+  "Дрожжевое тесто": {
+    "id": 1851,
+    "confidence": "high"
+  },
+  "Кофейный ликер": {
+    "id": 147965,
+    "confidence": "high"
+  },
+  "Мраморная говядина": {
+    "id": 155795,
+    "confidence": "high"
+  },
+  "Куриные крылышки": {
+    "id": 16663,
+    "confidence": "high"
+  },
+  "Филе горбуши": {
+    "id": 84956,
+    "confidence": "high"
+  },
+  "Чипсы": {
+    "id": 1973,
+    "confidence": "high"
+  },
+  "Белый амур": {
+    "id": 397393,
+    "confidence": "high"
+  },
+  "Белые грибы": {
+    "id": 83821,
+    "confidence": "high"
+  },
+  "Бельгийский шоколад": {
+    "id": 172171,
+    "confidence": "high"
+  },
+  "Сок": {
+    "id": 1780,
+    "confidence": "high"
+  },
+  "Цедра": {
+    "id": 1948,
+    "confidence": "high"
+  },
+  "Стевия": {
+    "id": 180983,
+    "confidence": "high"
+  },
+  "Королевские креветки": {
+    "id": 170906,
+    "confidence": "high"
+  },
+  "Кускус": {
+    "id": 23004,
+    "confidence": "high"
+  },
+  "Шиповник": {
+    "id": 1982,
+    "confidence": "high"
+  },
+  "Сыворотка": {
+    "id": 5077,
+    "confidence": "high"
+  },
+  "Пророщенный маш": {
+    "id": 1428,
+    "confidence": "high"
+  },
+  "Финики": {
+    "id": 1915,
+    "confidence": "high"
+  },
+  "Кешью": {
+    "id": 72583,
+    "confidence": "high"
+  },
+  "Рыбное филе": {
+    "id": 1913,
+    "confidence": "high"
+  },
+  "Чеддер": {
+    "id": 121582,
+    "confidence": "high"
+  },
+  "Томатный соус": {
+    "id": 1795,
+    "confidence": "high"
+  },
+  "Листья клубники": {
+    "id": 75964,
+    "confidence": "high"
+  },
+  "Крабы": {
+    "id": 1302,
+    "confidence": "high"
+  },
+  "Кижуч": {
+    "id": 1264,
+    "confidence": "high"
+  },
+  "Анчоусы": {
+    "id": 1025,
+    "confidence": "high"
+  },
+  "Горчица зернистая": {
+    "id": 1133,
+    "confidence": "high"
+  },
+  "Крем сливочный": {
+    "id": 34484,
+    "confidence": "high"
+  },
+  "Сахарный сироп": {
+    "id": 1752,
+    "confidence": "high"
+  },
+  "Простокваша": {
+    "id": 1638,
+    "confidence": "high"
+  },
+  "Фета": {
+    "id": 1907,
+    "confidence": "high"
+  },
+  "Отвар": {
+    "id": 353938,
+    "confidence": "high"
+  },
+  "Пророщенная гречка": {
+    "id": 170950,
+    "confidence": "high"
+  },
+  "Куриные лапки": {
+    "id": 10320,
+    "confidence": "high"
+  },
+  "Хурма": {
+    "id": 1947,
+    "confidence": "high"
+  },
+  "Кальмары": {
+    "id": 1225,
+    "confidence": "high"
+  },
+  "Таркинский перец": {
+    "id": 1572,
+    "confidence": "high"
+  },
+  "Кокосовая мука": {
+    "id": 119202,
+    "confidence": "high"
+  },
+  "Белая смородина": {
+    "id": 174269,
+    "confidence": "high"
+  },
+  "Свиная вырезка": {
+    "id": 49562,
+    "confidence": "high"
+  },
+  "Миндальная мука": {
+    "id": 23669,
+    "confidence": "high"
+  },
+  "Ткемали Соус": {
+    "id": 1863,
+    "confidence": "high"
+  },
+  "Рассол": {
+    "id": 226072,
+    "confidence": "high"
+  },
+  "Адыгейский сыр": {
+    "id": 1821,
+    "confidence": "high"
+  },
+  "Филе свинины": {
+    "id": 347105,
+    "confidence": "high"
+  },
+  "Аджика": {
+    "id": 1016,
+    "confidence": "high"
+  },
+  "Круглый рис": {
+    "id": 23952,
+    "confidence": "high"
+  },
+  "Фейхоа": {
+    "id": 1905,
+    "confidence": "high"
+  },
+  "Конфитюр": {
+    "id": 1291,
+    "confidence": "high"
+  },
+  "Мясной бульон": {
+    "id": 68189,
+    "confidence": "high"
+  },
+  "Майоран": {
+    "id": 1382,
+    "confidence": "high"
+  },
+  "Королевские шампиньоны": {
+    "id": 1977,
+    "confidence": "high"
+  },
+  "Шалфей": {
+    "id": 1975,
+    "confidence": "high"
+  },
+  "Спаржа белая": {
+    "id": 1803,
+    "confidence": "high"
+  },
+  "Шоколадное масло": {
+    "id": 150596,
+    "confidence": "high"
+  },
+  "Печенье бисквитное": {
+    "id": 342754,
+    "confidence": "high"
+  },
+  "Щавель": {
+    "id": 1992,
+    "confidence": "high"
+  },
+  "Мороженое": {
+    "id": 1456,
+    "confidence": "high"
+  },
+  "Херес": {
+    "id": 1929,
+    "confidence": "high"
+  },
+  "Желтые сливы": {
+    "id": 112247,
+    "confidence": "high"
+  },
+  "Ксилит": {
+    "id": 434641,
+    "confidence": "high"
+  },
+  "Морской коктейль": {
+    "id": 1278,
+    "confidence": "high"
+  },
+  "Салат Айсберг": {
+    "id": 93420,
+    "confidence": "high"
+  },
+  "Рисовая мука": {
+    "id": 24896,
+    "confidence": "high"
+  },
+  "Спаржа зеленая": {
+    "id": 1803,
+    "confidence": "high"
+  },
+  "Лемонграсс": {
+    "id": 167483,
+    "confidence": "high"
+  },
+  "Хек": {
+    "id": 1928,
+    "confidence": "high"
+  },
+  "Абрикосы": {
+    "id": 72265,
+    "confidence": "high"
+  },
+  "Вымя говяжье": {
+    "id": 1118,
+    "confidence": "high"
+  },
+  "Хмель": {
+    "id": 298222,
+    "confidence": "high"
+  },
+  "Варенье абрикосовое": {
+    "id": 1013,
+    "confidence": "high"
+  },
+  "Шишки сосновые": {
+    "id": 1983,
+    "confidence": "high"
+  },
+  "Морская капуста": {
+    "id": 48451,
+    "confidence": "high"
+  },
+  "Нут": {
+    "id": 1504,
+    "confidence": "high"
+  },
+  "Ликёр": {
+    "id": 1351,
+    "confidence": "high"
+  },
+  "Лимонад": {
+    "id": 1353,
+    "confidence": "high"
+  },
+  "Стевия в пакетиках": {
+    "id": 180983,
+    "confidence": "high"
+  },
+  "Песочное тесто": {
+    "id": 1854,
+    "confidence": "high"
+  },
+  "Гарам масала": {
+    "id": 1120,
+    "confidence": "high"
+  },
+  "Пажитник": {
+    "id": 1540,
+    "confidence": "high"
+  },
+  "Какао масло": {
+    "id": 24068,
+    "confidence": "high"
+  },
+  "Кольраби": {
+    "id": 2275,
+    "confidence": "high"
+  },
+  "Спаржа": {
+    "id": 1803,
+    "confidence": "high"
+  },
+  "Крем заварной": {
+    "id": 1185,
+    "confidence": "high"
+  },
+  "Красная смородина": {
+    "id": 174269,
+    "confidence": "high"
+  },
+  "Самогон": {
+    "id": 354818,
+    "confidence": "high"
+  },
+  "Овёс": {
+    "id": 1507,
+    "confidence": "high"
+  },
+  "Лепестки роз": {
+    "id": 407620,
+    "confidence": "high"
+  },
+  "Лангусты": {
+    "id": 1345,
+    "confidence": "high"
+  },
+  "Маракуйя": {
+    "id": 1391,
+    "confidence": "high"
+  },
+  "Кедровые орешки": {
+    "id": 1257,
+    "confidence": "high"
+  },
+  "Хлебцы": {
+    "id": 1933,
+    "confidence": "high"
+  },
+  "Редиска": {
+    "id": 126962,
+    "confidence": "high"
+  },
+  "Замороженная тыква": {
+    "id": 1880,
+    "confidence": "high"
+  },
+  "Льняная мука": {
+    "id": 274048,
+    "confidence": "high"
+  },
+  "Отруби ржаные": {
+    "id": 119255,
+    "confidence": "high"
+  },
+  "Жасмин": {
+    "id": 295687,
+    "confidence": "high"
+  },
+  "Взбитые сливки": {
+    "id": 1097,
+    "confidence": "high"
+  },
+  "Карп": {
+    "id": 1249,
+    "confidence": "high"
+  },
+  "Стручок ванили": {
+    "id": 302982,
+    "confidence": "high"
+  },
+  "Луковый порошок": {
+    "id": 19578,
+    "confidence": "high"
+  },
+  "Салака": {
+    "id": 1697,
+    "confidence": "high"
+  },
+  "Сок грейпфрута": {
+    "id": 79957,
+    "confidence": "high"
+  },
+  "Кайенский перец": {
+    "id": 11715,
+    "confidence": "high"
+  },
+  "Почки свиные": {
+    "id": 1635,
+    "confidence": "high"
+  },
+  "Алкоголь": {
+    "id": 1019,
+    "confidence": "high"
+  },
+  "Вермут": {
+    "id": 1094,
+    "confidence": "high"
+  },
+  "Овощи": {
+    "id": 1508,
+    "confidence": "high"
+  },
+  "Икра мойвы": {
+    "id": 128692,
+    "confidence": "high"
+  },
+  "Сушеная вишня": {
+    "id": 34859,
+    "confidence": "high"
+  },
+  "Сырокопченая колбаса": {
+    "id": 49401,
+    "confidence": "high"
+  },
+  "Лепешка": {
+    "id": 1349,
+    "confidence": "high"
+  },
+  "Пророщенная соя": {
+    "id": 1800,
+    "confidence": "high"
+  },
+  "Помело": {
+    "id": 1620,
+    "confidence": "high"
+  },
+  "Орегано свежий": {
+    "id": 1525,
+    "confidence": "high"
+  },
+  "Эскарол": {
+    "id": 187227,
+    "confidence": "high"
+  },
+  "Овечий сыр": {
+    "id": 70767,
+    "confidence": "high"
+  },
+  "Грейпфрут": {
+    "id": 1139,
+    "confidence": "high"
+  },
+  "Содовая": {
+    "id": 12103,
+    "confidence": "high"
+  },
+  "Киноа": {
+    "id": 1267,
+    "confidence": "high"
+  },
+  "Устричный соус": {
+    "id": 1796,
+    "confidence": "high"
+  },
+  "Ростки бамбука": {
+    "id": 126414,
+    "confidence": "high"
+  },
+  "Вино": {
+    "id": 1100,
+    "confidence": "high"
+  },
+  "Сумах": {
+    "id": 1810,
+    "confidence": "high"
+  },
+  "Сёмга": {
+    "id": 1722,
+    "confidence": "high"
+  },
+  "Листья, цветки, коренья, кора": {
+    "id": 15231,
+    "confidence": "high"
+  },
+  "Макароны ракушки": {
+    "id": 16329,
+    "confidence": "high"
+  },
+  "Ананасовый сок": {
+    "id": 18699,
+    "confidence": "high"
+  },
+  "Гавайская смесь замороженная": {
+    "id": 75763,
+    "confidence": "high"
+  },
+  "Сыр с плесенью": {
+    "id": 1820,
+    "confidence": "high"
+  },
+  "Козий сыр": {
+    "id": 23526,
+    "confidence": "high"
+  },
+  "Ревень": {
+    "id": 1668,
+    "confidence": "high"
+  },
+  "Цветки ромашки": {
+    "id": 148361,
+    "confidence": "high"
+  },
+  "Пектин": {
+    "id": 1566,
+    "confidence": "high"
+  },
+  "Тесто": {
+    "id": 197159,
+    "confidence": "high"
+  },
+  "Тахини": {
+    "id": 147185,
+    "confidence": "high"
+  },
+  "Глютамат натрия": {
+    "id": 367045,
+    "confidence": "high"
+  },
+  "Гранатовый сироп": {
+    "id": 211098,
+    "confidence": "high"
+  },
+  "Голубика": {
+    "id": 1128,
+    "confidence": "high"
+  },
+  "Говяжья грудинка": {
+    "id": 149167,
+    "confidence": "high"
+  },
+  "Салями": {
+    "id": 1699,
+    "confidence": "high"
+  },
+  "Икра рыбная": {
+    "id": 1205,
+    "confidence": "high"
+  },
+  "Морепродукты": {
+    "id": 1453,
+    "confidence": "high"
+  },
+  "Смесь цукатов": {
+    "id": 171908,
+    "confidence": "high"
+  },
+  "Одуванчик": {
+    "id": 295993,
+    "confidence": "high"
+  },
+  "Икра сазана": {
+    "id": 1205,
+    "confidence": "high"
+  },
+  "Колбаса полукопченая": {
+    "id": 1280,
+    "confidence": "high"
+  },
+  "Анис": {
+    "id": 1024,
+    "confidence": "high"
+  },
+  "Овсяная крупа": {
+    "id": 1321,
+    "confidence": "high"
+  },
+  "Лопатка свиная": {
+    "id": 346273,
+    "confidence": "high"
+  },
+  "Фенхель": {
+    "id": 1906,
+    "confidence": "high"
+  },
+  "Йодированная соль": {
+    "id": 10140,
+    "confidence": "high"
+  },
+  "Легкое": {
+    "id": 1347,
+    "confidence": "high"
+  },
+  "Шафран": {
+    "id": 1978,
+    "confidence": "high"
+  },
+  "Квас": {
+    "id": 1256,
+    "confidence": "high"
+  },
+  "Шалфей свежий": {
+    "id": 1975,
+    "confidence": "high"
+  },
+  "Ирга": {
+    "id": 1210,
+    "confidence": "high"
+  },
+  "Рисовое вино": {
+    "id": 158171,
+    "confidence": "high"
+  },
+  "Свиная шейка": {
+    "id": 1980,
+    "confidence": "high"
+  },
+  "Арахисовое масло": {
+    "id": 10940,
+    "confidence": "high"
+  },
+  "Орехи": {
+    "id": 1528,
+    "confidence": "high"
+  },
+  "Мидии": {
+    "id": 1432,
+    "confidence": "high"
+  },
+  "Свиной жир": {
+    "id": 1182,
+    "confidence": "high"
+  },
+  "Готовые тарталетки": {
+    "id": 1841,
+    "confidence": "high"
+  },
+  "Язык говяжий": {
+    "id": 2001,
+    "confidence": "high"
+  },
+  "Морской окунь": {
+    "id": 1517,
+    "confidence": "high"
+  },
+  "Листья виноградные": {
+    "id": 1357,
+    "confidence": "high"
+  },
+  "Пшеничная крупа": {
+    "id": 1323,
+    "confidence": "high"
+  },
+  "Карась": {
+    "id": 1246,
+    "confidence": "high"
+  },
+  "Бобы": {
+    "id": 1067,
+    "confidence": "high"
+  },
+  "Ливерная колбаса": {
+    "id": 187453,
+    "confidence": "high"
+  },
+  "Апельсиновый ликер": {
+    "id": 42578,
+    "confidence": "high"
+  },
+  "Лисички": {
+    "id": 299827,
+    "confidence": "high"
+  },
+  "Пастернак": {
+    "id": 1560,
+    "confidence": "high"
+  },
+  "Фунчоза": {
+    "id": 1923,
+    "confidence": "high"
+  },
+  "Водоросли": {
+    "id": 1117,
+    "confidence": "high"
+  },
+  "Семечки": {
+    "id": 1728,
+    "confidence": "high"
+  },
+  "Готовый пудинг": {
+    "id": 1642,
+    "confidence": "high"
+  },
+  "Мясо кабана": {
+    "id": 9047,
+    "confidence": "high"
+  },
+  "Масло ореховое": {
+    "id": 29041,
+    "confidence": "high"
+  },
+  "Бразильский орех": {
+    "id": 1529,
+    "confidence": "high"
+  },
+  "Крыжовник": {
+    "id": 1325,
+    "confidence": "high"
+  },
+  "Калина": {
+    "id": 1222,
+    "confidence": "high"
+  },
+  "Гусь": {
+    "id": 1155,
+    "confidence": "high"
+  },
+  "Сдобное тесто": {
+    "id": 380248,
+    "confidence": "high"
+  },
+  "Винный уксус красный": {
+    "id": 13133,
+    "confidence": "high"
+  },
+  "Белуга": {
+    "id": 71697,
+    "confidence": "high"
+  },
+  "Гранатовый сок": {
+    "id": 73009,
+    "confidence": "high"
+  },
+  "Омары, раки": {
+    "id": 46750,
+    "confidence": "high"
+  },
+  "Яблочное пюре": {
+    "id": 10651,
+    "confidence": "high"
+  },
+  "Голень индейки": {
+    "id": 4938,
+    "confidence": "high"
+  },
+  "Дайкон": {
+    "id": 1156,
+    "confidence": "high"
+  },
+  "Колбасный сыр": {
+    "id": 1825,
+    "confidence": "high"
+  },
+  "Табаско": {
+    "id": 189937,
+    "confidence": "high"
+  },
+  "Льняное масло": {
+    "id": 209150,
+    "confidence": "high"
+  },
+  "Бедро индейки": {
+    "id": 239249,
+    "confidence": "high"
+  },
+  "Пророщенный овес": {
+    "id": 1507,
+    "confidence": "high"
+  },
+  "Блюда с соусом Сальса": {
+    "id": 1135,
+    "confidence": "high"
+  },
+  "Хлопья": {
+    "id": 10605,
+    "confidence": "high"
+  },
+  "Перец розовый молотый": {
+    "id": 1582,
+    "confidence": "high"
+  },
+  "Язык свиной": {
+    "id": 2002,
+    "confidence": "high"
+  },
+  "Рожки": {
+    "id": 1679,
+    "confidence": "high"
+  },
+  "Можжевеловые ягоды": {
+    "id": 167485,
+    "confidence": "high"
+  },
+  "Агар-агар": {
+    "id": 1015,
+    "confidence": "high"
+  },
+  "Блины готовые": {
+    "id": 1065,
+    "confidence": "high"
+  },
+  "Щучья икра": {
+    "id": 1205,
+    "confidence": "high"
+  },
+  "Черная чечевица": {
+    "id": 206229,
+    "confidence": "high"
+  },
+  "Капуста брюссельская": {
+    "id": 1232,
+    "confidence": "high"
+  },
+  "Гусиная печень": {
+    "id": 1598,
+    "confidence": "high"
+  },
+  "Кукурузные отруби": {
+    "id": 4108,
+    "confidence": "high"
+  },
+  "Тыквенные семечки": {
+    "id": 1730,
+    "confidence": "high"
+  },
+  "Мука амаранта": {
+    "id": 1460,
+    "confidence": "high"
+  },
+  "Треска": {
+    "id": 1876,
+    "confidence": "high"
+  },
+  "Айва": {
+    "id": 1017,
+    "confidence": "high"
+  },
+  "Семена льна": {
+    "id": 1725,
+    "confidence": "high"
+  },
+  "Майоран сухой": {
+    "id": 1382,
+    "confidence": "high"
+  },
+  "Майоран свежий": {
+    "id": 1382,
+    "confidence": "high"
+  },
+  "Барбарис": {
+    "id": 1049,
+    "confidence": "high"
+  },
+  "Соленые грибы": {
+    "id": 153409,
+    "confidence": "high"
+  },
+  "Творожные сырки": {
+    "id": 1838,
+    "confidence": "high"
+  },
+  "Арбузы": {
+    "id": 1028,
+    "confidence": "high"
+  },
+  "Свиной фарш": {
+    "id": 1895,
+    "confidence": "high"
+  },
+  "Ореховая паста": {
+    "id": 1554,
+    "confidence": "high"
+  },
+  "Килька": {
+    "id": 1265,
+    "confidence": "high"
+  },
+  "Физалис": {
+    "id": 1909,
+    "confidence": "high"
+  },
+  "Шиитаке": {
+    "id": 2287,
+    "confidence": "high"
+  },
+  "Земляника": {
+    "id": 1194,
+    "confidence": "high"
+  },
+  "Корейка свиная": {
+    "id": 1293,
+    "confidence": "high"
+  },
+  "Мидии в ракушках": {
+    "id": 1432,
+    "confidence": "high"
+  },
+  "Чёрные бобы": {
+    "id": 27192,
+    "confidence": "high"
+  },
+  "Тунец": {
+    "id": 1878,
+    "confidence": "high"
+  },
+  "Халва": {
+    "id": 1924,
+    "confidence": "high"
+  },
+  "Шампанское": {
+    "id": 1976,
+    "confidence": "high"
+  },
+  "Листы лазаньи": {
+    "id": 151794,
+    "confidence": "high"
+  },
+  "Маш (мунг)": {
+    "id": 1428,
+    "confidence": "high"
+  },
+  "Ежевика": {
+    "id": 1170,
+    "confidence": "high"
+  },
+  "Грудинка свиная": {
+    "id": 1149,
+    "confidence": "high"
+  },
+  "Яичная лапша": {
+    "id": 66517,
+    "confidence": "high"
+  },
+  "Тесто фило": {
+    "id": 1859,
+    "confidence": "high"
+  },
+  "Капуста савойская": {
+    "id": 1239,
+    "confidence": "high"
+  },
+  "Горький миндаль": {
+    "id": 1433,
+    "confidence": "high"
+  },
+  "Куропатки": {
+    "id": 404551,
+    "confidence": "high"
+  },
+  "Репа": {
+    "id": 1672,
+    "confidence": "high"
+  },
+  "Барабулька": {
+    "id": 1046,
+    "confidence": "high"
+  },
+  "Капуста краснокочанная": {
+    "id": 1236,
+    "confidence": "high"
+  },
+  "Спаржа фиолетовая": {
+    "id": 1803,
+    "confidence": "high"
+  },
+  "Шнитт-лук": {
+    "id": 1985,
+    "confidence": "high"
+  },
+  "Фетакса": {
+    "id": 1907,
+    "confidence": "high"
+  },
+  "Мацони": {
+    "id": 1427,
+    "confidence": "high"
+  },
+  "Соевое молоко": {
+    "id": 1447,
+    "confidence": "high"
+  },
+  "Рис жасмин": {
+    "id": 300388,
+    "confidence": "high"
+  },
+  "Филе трески": {
+    "id": 1914,
+    "confidence": "high"
+  },
+  "Тофу": {
+    "id": 1875,
+    "confidence": "high"
+  },
+  "Печень трески": {
+    "id": 1604,
+    "confidence": "high"
+  },
+  "Кета": {
+    "id": 1259,
+    "confidence": "high"
+  },
+  "Папайя": {
+    "id": 1544,
+    "confidence": "high"
+  },
+  "Рыбный бульон": {
+    "id": 5395,
+    "confidence": "high"
+  },
+  "Мандариновая кожура": {
+    "id": 146668,
+    "confidence": "high"
+  },
+  "Лимонник": {
+    "id": 1355,
+    "confidence": "high"
+  },
+  "Смесь сухофруктов": {
+    "id": 62941,
+    "confidence": "high"
+  },
+  "Соус Васаби": {
+    "id": 123750,
+    "confidence": "high"
+  },
+  "Абсент": {
+    "id": 150823,
+    "confidence": "high"
+  },
+  "Ячмень": {
+    "id": 2012,
+    "confidence": "high"
+  },
+  "Конопляное зерно": {
+    "id": 295873,
+    "confidence": "high"
+  },
+  "Сушеный лук": {
+    "id": 1367,
+    "confidence": "high"
+  },
+  "Сок дыни": {
+    "id": 334310,
+    "confidence": "high"
+  },
+  "Зефир": {
+    "id": 1196,
+    "confidence": "high"
+  },
+  "Замороженные грибы": {
+    "id": 153409,
+    "confidence": "high"
+  },
+  "Манго": {
+    "id": 1386,
+    "confidence": "high"
+  },
+  "Сибас": {
+    "id": 1734,
+    "confidence": "high"
+  },
+  "Почки говяжьи": {
+    "id": 1635,
+    "confidence": "high"
+  },
+  "Отруби": {
+    "id": 1539,
+    "confidence": "high"
+  },
+  "Кленовый сироп": {
+    "id": 13946,
+    "confidence": "high"
+  },
+  "Протеин": {
+    "id": 281752,
+    "confidence": "high"
+  },
+  "Шоколадный ликер": {
+    "id": 29727,
+    "confidence": "high"
+  },
+  "Конфеты": {
+    "id": 1290,
+    "confidence": "high"
+  },
+  "Кресс-салат": {
+    "id": 1313,
+    "confidence": "high"
+  },
+  "Джин": {
+    "id": 168252,
+    "confidence": "high"
+  },
+  "Мартини": {
+    "id": 1395,
+    "confidence": "high"
+  },
+  "Пшеничные отруби": {
+    "id": 384223,
+    "confidence": "high"
+  },
+  "Замороженные опята": {
+    "id": 1524,
+    "confidence": "high"
+  },
+  "Коричневый бурый рис": {
+    "id": 413676,
+    "confidence": "high"
+  },
+  "Морская капуста сушеная": {
+    "id": 14627,
+    "confidence": "high"
+  },
+  "Экстракт стевии в таблетках": {
+    "id": 22192,
+    "confidence": "high"
+  },
+  "Батат": {
+    "id": 1052,
+    "confidence": "high"
+  },
+  "Морошка": {
+    "id": 1457,
+    "confidence": "high"
+  },
+  "Зеленая редька": {
+    "id": 1670,
+    "confidence": "high"
+  },
+  "Булочка": {
+    "id": 1082,
+    "confidence": "high"
+  },
+  "Виски": {
+    "id": 1113,
+    "confidence": "high"
+  },
+  "Путассу": {
+    "id": 1645,
+    "confidence": "high"
+  },
+  "Облепиха": {
+    "id": 1506,
+    "confidence": "high"
+  },
+  "Скумбрия консервированная": {
+    "id": 1758,
+    "confidence": "high"
+  },
+  "Фарро": {
+    "id": 387907,
+    "confidence": "high"
+  },
+  "Каннеллони": {
+    "id": 1229,
+    "confidence": "high"
+  },
+  "Моллюски": {
+    "id": 1440,
+    "confidence": "high"
+  },
+  "Горох желтый": {
+    "id": 1131,
+    "confidence": "high"
+  },
+  "Патока": {
+    "id": 1563,
+    "confidence": "high"
+  },
+  "Псиллиум": {
+    "id": 200390,
+    "confidence": "high"
+  },
+  "Сыр Бри": {
+    "id": 5962,
+    "confidence": "high"
+  },
+  "Морской язык": {
+    "id": 1458,
+    "confidence": "high"
+  },
+  "Бамия": {
+    "id": 1043,
+    "confidence": "high"
+  },
+  "Виноградный сок": {
+    "id": 167791,
+    "confidence": "high"
+  },
+  "Бульонный кубик": {
+    "id": 1327,
+    "confidence": "high"
+  },
+  "Тапиока": {
+    "id": 1840,
+    "confidence": "high"
+  },
+  "Рапаны": {
+    "id": 1662,
+    "confidence": "high"
+  },
+  "Кэроб": {
+    "id": 1340,
+    "confidence": "high"
+  },
+  "Ячневая крупа": {
+    "id": 1324,
+    "confidence": "high"
+  },
+  "Апельсиновая кожура": {
+    "id": 114150,
+    "confidence": "high"
+  },
+  "Дорадо": {
+    "id": 1163,
+    "confidence": "high"
+  },
+  "Лягушачьи лапки": {
+    "id": 1379,
+    "confidence": "high"
+  },
+  "Лимонная кожура": {
+    "id": 125217,
+    "confidence": "high"
+  },
+  "Миндальный экстракт": {
+    "id": 192477,
+    "confidence": "high"
+  },
+  "Нектарин": {
+    "id": 1500,
+    "confidence": "high"
+  },
+  "Филе форели": {
+    "id": 63987,
+    "confidence": "high"
+  },
+  "Чиа семена": {
+    "id": 1727,
+    "confidence": "high"
+  },
+  "Щупальца кальмара": {
+    "id": 221368,
+    "confidence": "high"
+  },
+  "Каракатица": {
+    "id": 1243,
+    "confidence": "high"
+  },
+  "Осьминог": {
+    "id": 1537,
+    "confidence": "high"
+  },
+  "Инжир": {
+    "id": 1209,
+    "confidence": "high"
+  },
+  "Сайра консервированная": {
+    "id": 1695,
+    "confidence": "high"
+  },
+  "Дыня": {
+    "id": 1169,
+    "confidence": "high"
+  },
+  "Паста орзо": {
+    "id": 119737,
+    "confidence": "high"
+  },
+  "Фасоль белая": {
+    "id": 1901,
+    "confidence": "high"
+  },
+  "Сушеные баклажаны": {
+    "id": 1039,
+    "confidence": "high"
+  },
+  "Гороховая мука": {
+    "id": 16701,
+    "confidence": "high"
+  },
+  "Чесночные стрелки": {
+    "id": 1806,
+    "confidence": "high"
+  },
+  "Сушки": {
+    "id": 1819,
+    "confidence": "high"
+  },
+  "Кукурузные хлопья": {
+    "id": 10955,
+    "confidence": "high"
+  },
+  "Овсяное печенье": {
+    "id": 84624,
+    "confidence": "high"
+  },
+  "Навага": {
+    "id": 1491,
+    "confidence": "high"
+  },
+  "Крылья индейки": {
+    "id": 22721,
+    "confidence": "high"
+  },
+  "Сакэ": {
+    "id": 404543,
+    "confidence": "high"
+  },
+  "Тортилья": {
+    "id": 175125,
+    "confidence": "high"
+  },
+  "Маринад": {
+    "id": 1393,
+    "confidence": "high"
+  },
+  "Утиная грудка": {
+    "id": 1150,
+    "confidence": "high"
+  },
+  "Рубец": {
+    "id": 1683,
+    "confidence": "high"
+  },
+  "Бренди": {
+    "id": 1072,
+    "confidence": "high"
+  },
+  "Вино крепкое (мадера)": {
+    "id": 1108,
+    "confidence": "high"
+  },
+  "Говяжий хвост": {
+    "id": 54684,
+    "confidence": "high"
+  },
+  "Патиссон": {
+    "id": 1562,
+    "confidence": "high"
+  },
+  "Смесь перцев горошком": {
+    "id": 292740,
+    "confidence": "high"
+  },
+  "Пенне": {
+    "id": 1569,
+    "confidence": "high"
+  },
+  "Мюсли": {
+    "id": 1484,
+    "confidence": "high"
+  },
+  "Виноградный уксус": {
+    "id": 231176,
+    "confidence": "high"
+  },
+  "Рябчики": {
+    "id": 1690,
+    "confidence": "high"
+  },
+  "Смородина": {
+    "id": 174269,
+    "confidence": "high"
+  },
+  "Палтус": {
+    "id": 1541,
+    "confidence": "high"
+  },
+  "Сакура": {
+    "id": 194327,
+    "confidence": "high"
+  },
+  "Утиные окорочка": {
+    "id": 1335,
+    "confidence": "high"
+  },
+  "Мятный сироп": {
+    "id": 1750,
+    "confidence": "high"
+  },
+  "Аквафаба": {
+    "id": 386980,
+    "confidence": "high"
+  },
+  "Кислое тесто": {
+    "id": 197159,
+    "confidence": "high"
+  },
+  "Инвертный сироп": {
+    "id": 1742,
+    "confidence": "high"
+  },
+  "Ряженка": {
+    "id": 1691,
+    "confidence": "high"
+  },
+  "Артишоки": {
+    "id": 16451,
+    "confidence": "high"
+  },
+  "Брюква": {
+    "id": 1077,
+    "confidence": "high"
+  },
+  "Овсяные отруби": {
+    "id": 333842,
+    "confidence": "high"
+  },
+  "Женьшень": {
+    "id": 243042,
+    "confidence": "high"
+  },
+  "Толокно овсяное": {
+    "id": 1865,
+    "confidence": "high"
+  },
+  "Концентрированное молоко": {
+    "id": 1444,
+    "confidence": "high"
+  },
+  "Пророщенная пшеница": {
+    "id": 153192,
+    "confidence": "high"
+  },
+  "Мандариновая цедра": {
+    "id": 1389,
+    "confidence": "high"
+  },
+  "Филе утки": {
+    "id": 1910,
+    "confidence": "high"
+  },
+  "Соя": {
+    "id": 1800,
+    "confidence": "high"
+  },
+  "Кальмары консервированные": {
+    "id": 1225,
+    "confidence": "high"
+  },
+  "Душица": {
+    "id": 1168,
+    "confidence": "high"
+  },
+  "Меч-рыба": {
+    "id": 45350,
+    "confidence": "high"
+  },
+  "Джусай": {
+    "id": 1161,
+    "confidence": "high"
+  },
+  "Мозги": {
+    "id": 1438,
+    "confidence": "high"
+  },
+  "Зеленая чечевица": {
+    "id": 35832,
+    "confidence": "high"
+  },
+  "Цикорий": {
+    "id": 1955,
+    "confidence": "high"
+  },
+  "Нутовая мука": {
+    "id": 1470,
+    "confidence": "high"
+  },
+  "Зубатка": {
+    "id": 1198,
+    "confidence": "high"
+  },
+  "Кожура, кора": {
+    "id": 277837,
+    "confidence": "high"
+  },
+  "Зайчатина": {
+    "id": 1187,
+    "confidence": "high"
+  },
+  "Тальятелле": {
+    "id": 13236,
+    "confidence": "high"
+  },
+  "Бузина": {
+    "id": 225429,
+    "confidence": "high"
+  },
+  "Крапива": {
+    "id": 1305,
+    "confidence": "high"
+  },
+  "Утиная печень": {
+    "id": 1603,
+    "confidence": "high"
+  },
+  "Сморчки": {
+    "id": 229690,
+    "confidence": "high"
+  },
+  "Сом": {
+    "id": 46882,
+    "confidence": "high"
+  },
+  "Стейк зубатки": {
+    "id": 1198,
+    "confidence": "high"
+  },
+  "Морское ушко": {
+    "id": 386147,
+    "confidence": "high"
+  },
+  "Клюквенный сироп": {
+    "id": 1745,
+    "confidence": "high"
+  },
+  "Тоник": {
+    "id": 1872,
+    "confidence": "high"
+  },
+  "Пряники": {
+    "id": 16132,
+    "confidence": "high"
+  },
+  "Соевое масло": {
+    "id": 61885,
+    "confidence": "high"
+  },
+  "Мясо криля": {
+    "id": 1487,
+    "confidence": "high"
+  },
+  "Коржи песочные": {
+    "id": 30837,
+    "confidence": "low",
+    "suggested_name": "ПЕСОЧНЫЙ КОРЖИК",
+    "score": 90
+  },
+  "Тамаринд": {
+    "id": 13357,
+    "confidence": "high"
+  },
+  "Мясные косточки": {
+    "id": 458733,
+    "confidence": "high"
+  },
+  "Марципан": {
+    "id": 1396,
+    "confidence": "high"
+  },
+  "Гречневая мука": {
+    "id": 112882,
+    "confidence": "high"
+  },
+  "Икра чёрная": {
+    "id": 1206,
+    "confidence": "high"
+  },
+  "Сардины консервированные": {
+    "id": 18388,
+    "confidence": "high"
+  },
+  "Компот": {
+    "id": 1283,
+    "confidence": "high"
+  },
+  "Древесные грибы": {
+    "id": 81048,
+    "confidence": "high"
+  },
+  "Свиная голова": {
+    "id": 47170,
+    "confidence": "high"
+  },
+  "Линь": {
+    "id": 7440,
+    "confidence": "high"
+  },
+  "Черемуха": {
+    "id": 1966,
+    "confidence": "high"
+  },
+  "Печень кролика": {
+    "id": 1600,
+    "confidence": "high"
+  },
+  "Шалфей сухой": {
+    "id": 290583,
+    "confidence": "high"
+  },
+  "Кукурузные палочки": {
+    "id": 1329,
+    "confidence": "high"
+  },
+  "Попкорн": {
+    "id": 1626,
+    "confidence": "high"
+  },
+  "Желудки свиные": {
+    "id": 1179,
+    "confidence": "high"
+  },
+  "Вино десертное": {
+    "id": 1102,
+    "confidence": "high"
+  },
+  "Меренги": {
+    "id": 165924,
+    "confidence": "high"
+  },
+  "Замороженные голубцы": {
+    "id": 67253,
+    "confidence": "high"
+  },
+  "Крем": {
+    "id": 1311,
+    "confidence": "high"
+  },
+  "Дикий рис": {
+    "id": 94688,
+    "confidence": "high"
+  },
+  "Корюшка": {
+    "id": 1298,
+    "confidence": "high"
+  },
+  "Угорь": {
+    "id": 1881,
+    "confidence": "high"
+  },
+  "Арония": {
+    "id": 75759,
+    "confidence": "high"
+  },
+  "Рябина": {
+    "id": 1688,
+    "confidence": "high"
+  },
+  "Вишневый сок": {
+    "id": 298515,
+    "confidence": "high"
+  },
+  "Вафли": {
+    "id": 1092,
+    "confidence": "high"
+  },
+  "Бисквитное тесто": {
+    "id": 241955,
+    "confidence": "high"
+  },
+  "Кокос": {
+    "id": 1276,
+    "confidence": "high"
+  },
+  "Бараньи яйца": {
+    "id": 2003,
+    "confidence": "high"
+  },
+  "Топленое молоко": {
+    "id": 1449,
+    "confidence": "high"
+  },
+  "Мясо бобра": {
+    "id": 9044,
+    "confidence": "high"
+  },
+  "Сухой завтрак": {
+    "id": 228323,
+    "confidence": "high"
+  },
+  "Топинамбур": {
+    "id": 1873,
+    "confidence": "high"
+  },
+  "Куриные шеи": {
+    "id": 16066,
+    "confidence": "high"
+  },
+  "Красный рис": {
+    "id": 432784,
+    "confidence": "high"
+  },
+  "Сервелат": {
+    "id": 249431,
+    "confidence": "high"
+  },
+  "Крем масляный": {
+    "id": 355766,
+    "confidence": "high"
+  },
+  "Ириски": {
+    "id": 1211,
+    "confidence": "high"
+  },
+  "Рокфор": {
+    "id": 170553,
+    "confidence": "high"
+  },
+  "Акула": {
+    "id": 263240,
+    "confidence": "high"
+  },
+  "Кукурузное масло": {
+    "id": 31031,
+    "confidence": "high"
+  },
+  "Вареники готовые": {
+    "id": 68504,
+    "confidence": "high"
+  },
+  "Персиковый сок": {
+    "id": 295777,
+    "confidence": "high"
+  },
+  "Рожь": {
+    "id": 414095,
+    "confidence": "high"
+  },
+  "Речная рыба": {
+    "id": 1687,
+    "confidence": "high"
+  },
+  "Трюфели": {
+    "id": 13404,
+    "confidence": "high"
+  },
+  "Мука без глютена": {
+    "id": 1481,
+    "confidence": "high"
+  },
+  "Соевая мука": {
+    "id": 36459,
+    "confidence": "high"
+  },
+  "Мясо, дичь": {
+    "id": 1486,
+    "confidence": "high"
+  },
+  "Макрель": {
+    "id": 112873,
+    "confidence": "high"
+  },
+  "Ягоды годжи": {
+    "id": 24067,
+    "confidence": "high"
+  },
+  "Настойка": {
+    "id": 243228,
+    "confidence": "high"
+  },
+  "Маринованный имбирь": {
+    "id": 123842,
+    "confidence": "high"
+  },
+  "Фазан": {
+    "id": 127129,
+    "confidence": "high"
+  },
+  "Замороженная капуста": {
+    "id": 14627,
+    "confidence": "high"
+  },
+  "Текила": {
+    "id": 1848,
+    "confidence": "high"
+  },
+  "Замороженная итальянская смесь": {
+    "id": 22870,
+    "confidence": "high"
+  },
+  "Мука": {
+    "id": 72050,
+    "confidence": "high"
+  },
+  "Сидр": {
+    "id": 1735,
+    "confidence": "high"
+  },
+  "Сушеный инжир": {
+    "id": 1209,
+    "confidence": "high"
+  },
+  "Перепела": {
+    "id": 1570,
+    "confidence": "high"
+  },
+  "Печень минтая": {
+    "id": 1602,
+    "confidence": "high"
+  },
+  "Грибной бульон": {
+    "id": 23416,
+    "confidence": "high"
+  },
+  "Боярышник": {
+    "id": 1071,
+    "confidence": "high"
+  },
+  "Кефаль": {
+    "id": 1261,
+    "confidence": "high"
+  },
+  "Мясо оленя": {
+    "id": 7625,
+    "confidence": "high"
+  },
+  "Килька в томатном соусе": {
+    "id": 1265,
+    "confidence": "high"
+  },
+  "Паста мисо": {
+    "id": 278692,
+    "confidence": "high"
+  },
+  "Пророщенные зерна": {
+    "id": 147775,
+    "confidence": "high"
+  },
+  "Пеленгас": {
+    "id": 1567,
+    "confidence": "high"
+  },
+  "Лаванда": {
+    "id": 167478,
+    "confidence": "high"
+  },
+  "Сардельки": {
+    "id": 1700,
+    "confidence": "high"
+  },
+  "Ставрида": {
+    "id": 1805,
+    "confidence": "high"
+  },
+  "Фруктоза": {
+    "id": 1920,
+    "confidence": "high"
+  },
+  "Сыр буррата": {
+    "id": 147472,
+    "confidence": "high"
+  },
+  "Гречневая лапша соба": {
+    "id": 26465,
+    "confidence": "high"
+  },
+  "Морской сиг": {
+    "id": 447282,
+    "confidence": "high"
+  },
+  "Икра минтая": {
+    "id": 1203,
+    "confidence": "high"
+  },
+  "Налим": {
+    "id": 1492,
+    "confidence": "high"
+  },
+  "Хлебобулочные изделия": {
+    "id": 1932,
+    "confidence": "high"
+  },
+  "Кока-кола": {
+    "id": 18057,
+    "confidence": "high"
+  },
+  "Карамбола": {
+    "id": 5503,
+    "confidence": "high"
+  },
+  "Синий чай": {
+    "id": 231635,
+    "confidence": "high"
+  },
+  "Сухой крем для торта": {
+    "id": 3434,
+    "confidence": "high"
+  },
+  "Пекан": {
+    "id": 300074,
+    "confidence": "high"
+  },
+  "Нерка": {
+    "id": 337896,
+    "confidence": "high"
+  },
+  "Печень баранья": {
+    "id": 1596,
+    "confidence": "high"
+  },
+  "Радиккьо": {
+    "id": 463964,
+    "confidence": "high"
+  }
+}
